@@ -10,3 +10,7 @@ WorshipFinder adalah sebuah website untuk mencari dan melacak tempat ibadah terd
 
 # ERD WorshipFinder:
 ![image](https://github.com/user-attachments/assets/1d240e67-0686-465d-8046-2bba331fd564)
+
+
+# Mockup WorshipFinder:
+![image](https://github.com/user-attachments/assets/c6108d4d-7228-47f1-b8fd-425198985d55)
