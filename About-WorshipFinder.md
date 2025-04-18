@@ -8,5 +8,5 @@
 WorshipFinder adalah sebuah website untuk mencari dan melacak tempat ibadah terdekat dari 6 agama yang ada di Indonesia, yaitu islam, katolik, protestan, konghucu, budha, dan hindu.
 
 
-ERD WorshipFinder:
-![](https://app.diagrams.net/#G1z6QJMoFmuas805UI0107L5QQG0xDBfzs#%7B%22pageId%22%3A%220NhsgVO1A3Ba3Pv4ibCV%22%7D)
+# ERD WorshipFinder:
+![image](https://github.com/user-attachments/assets/1d240e67-0686-465d-8046-2bba331fd564)
